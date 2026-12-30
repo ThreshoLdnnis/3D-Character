@@ -3,8 +3,27 @@
 | 角色 | 内容 | 快速入口 |
 | --- | --- | --- |
 | [银发樱粉](Silver-Blossom/README.md) | 可转动的全身角色、眨眼露齿笑、双手叉腰和举牌拜年 | [下载离线互动预览](https://github.com/ThreshoLdnnis/3D-Character/releases/download/silver-blossom-v1.0.0/Silver-Blossom-3D.html) · [制作教程](Silver-Blossom/outputs/从原画到虚拟形象.md) · [工程下载](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/silver-blossom-v1.0.0) |
-| [星见](Hoshimi) | 羊年大吉 2027 | [动作与预览图](Hoshimi/Hoshimi-Sheep2027) · [预览器说明](Hoshimi/viewer/README.md) |
+| [星见](Hoshimi/README.md) | 猫耳全身角色、独立眼球与口型、羊年举牌动画 | [角色介绍](#hoshimi) · [动作与预览图](Hoshimi/Hoshimi-Sheep2027) · [预览器说明](Hoshimi/viewer/README.md) · [工程下载](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/hoshimi-v7.1) |
 | [霁雪](gallery) | 白发角色静态半身像、4K 贴图和精修对照 | [渲染图库](gallery) · [作品包与工程](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/v1.0.0) |
+
+---
+
+<a id="hoshimi"></a>
+
+## 星见 · Hoshimi
+
+[![星见挥手、星瞳、微笑和服装细节](Hoshimi/Hoshimi-V7/Hoshimi-V7.png)](Hoshimi/README.md)
+
+星见是银白短发、金色星瞳的猫耳全身角色。模型从[正面原画](Hoshimi/Hoshimi-V7/Concept.png)出发，在基础网格上重建了独立眼球、唇形、牙列和舌体，补齐侧鬓与后颈的发束，并为水手服、裙摆和尾巴调整了骨骼权重与碰撞体。
+
+| 版本 | 适合查看 | 快速下载 |
+| --- | --- | --- |
+| **V7 标准版** | 旋转全身、对照原画、切换表情与口型、检查 10 段骨骼动作 | [离线预览](https://github.com/ThreshoLdnnis/3D-Character/releases/download/hoshimi-v7.1/Hoshimi-V7-Live.html) · [完整工程](https://github.com/ThreshoLdnnis/3D-Character/releases/download/hoshimi-v7.1/Hoshimi-V7.zip) |
+| **V7.1 举牌版** | 右手举「羊年大吉」手牌，左手挥手。拖动进度条可定格并导出透明图 | [4.8 秒视频](Hoshimi/Hoshimi-Sheep2027/Greeting.mp4) · [离线预览](https://github.com/ThreshoLdnnis/3D-Character/releases/download/hoshimi-v7.1/Hoshimi-Live.html) · [完整工程](https://github.com/ThreshoLdnnis/3D-Character/releases/download/hoshimi-v7.1/Hoshimi-Sheep2027.zip) |
+
+下载 HTML 后用桌面 Chrome 或 Edge 打开。模型和贴图已内嵌，预览时无需联网。使用第三方播放器时，请把举牌版 VRM 与对应的 VRMA 动作配套加载。
+
+[星见项目详解](Hoshimi/README.md) · [预览器源码和构建步骤](Hoshimi/viewer/README.md) · [动作与预览图](Hoshimi/Hoshimi-Sheep2027) · [工程、模型和校验文件](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/hoshimi-v7.1)
 
 ---
 
