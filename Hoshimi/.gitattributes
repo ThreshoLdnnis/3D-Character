@@ -1,0 +1,4 @@
+*.vrma binary
+*.mp4 binary
+*.csv -text
+SHA256SUMS.txt -text
