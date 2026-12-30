@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>银发樱粉 · 3D 模型预览</title>
+<style>
+:root{--paper:#fffbfa;--cherry:#aa4564;--ink:#482f3b;--muted:#906f7b;--edge:#eedde3;--p:290px}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:14px "Microsoft YaHei UI","PingFang SC",sans-serif;overflow:hidden;background:var(--paper)}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;touch-action:manipulation}
+button{border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap;padding:0;font-weight:550}
+button:hover{background:#f8e5ec;color:var(--cherry)}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #b33d64;outline-offset:3px}
+svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#stage{position:fixed;inset:0 var(--p) 0 0;isolation:isolate;background:radial-gradient(ellipse at 47% 40%,#fffdfa 2%,#fff3f0 52%,#f0d6e1)}
+#stage[data-background=clay]{background:radial-gradient(ellipse at 50% 30%,#fffdf9,#e9e2e3)}
+#stage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}#stage canvas:active{cursor:grabbing}
+aside{position:fixed;right:0;top:0;bottom:0;width:var(--p);padding:24px 23px 20px;display:flex;flex-direction:column;background:linear-gradient(160deg,#fffdfb 2%,#fff8f8 85%);box-shadow:-4px 0 20px #57203610;border-left:1px solid #fff;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#edc9d5 transparent}
+.brand{display:flex;align-items:center;gap:13px;margin:0 0 26px}
+.brand svg{width:42px;height:42px;stroke:none;fill:#db7390}
+h1{font:700 25px "Songti SC",SimSun,serif;letter-spacing:2px;margin:0 0 4px}
+.brand small{color:var(--muted);font-size:12px;letter-spacing:.12em}
+section{border-top:1px solid var(--edge);padding:20px 0 23px}
+h2{font-size:14px;display:flex;align-items:center;gap:7px;margin:0 0 13px}
+h2 svg{color:var(--cherry);width:17px;height:17px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.grid button,select{border:1px solid #eddfe3;border-radius:10px;background:#fff;height:39px;font-size:13px;letter-spacing:.02em}
+.grid button:hover{background:#fbeff2;border-color:#dbb1c0}
+.grid [aria-pressed=true],.dock [aria-pressed=true]{color:#fff;background:var(--cherry);border-color:var(--cherry);box-shadow:0 3px 8px #8d335724}
+.grid button svg{width:17px;height:17px;stroke-width:1.55}
+select{width:100%;margin:9px 0 14px;color:#755160;padding:0 8px;background-color:#fffafa}
+.level,.toggle{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}
+.level{white-space:nowrap}.level input{flex:1}
+.level output{min-width:35px;font:600 12px Arial;color:var(--cherry);text-align:right}
+input[type=range]{accent-color:var(--cherry);width:100%;min-width:25px;height:4px;cursor:pointer;margin:8px 0}
+#background{display:flex;gap:6px}
+#background button{flex:1;height:64px;flex-direction:column;border-radius:12px;gap:6px;font-size:12px;color:#775562}
+.swatch{border:2px solid #fff;border-radius:50%;width:29px;height:29px;box-shadow:0 0 0 1px #eadce1}
+[data-bg=garden] .swatch{background:radial-gradient(circle at 60% 42%,#fff 0 8%,transparent 9%),linear-gradient(135deg,#afd9fa 16%,#ffd5e1 48%,#eb91b0 65%,#abb889 82%)}
+[data-bg=studio] .swatch{background:linear-gradient(135deg,#fff9f5,#f4cad7)}
+[data-bg=clay] .swatch{background:linear-gradient(135deg,#f9f7f4 15%,#bcb2b7)}
+#background [aria-pressed=true]{color:var(--cherry)}
+#background [aria-pressed=true] .swatch{box-shadow:0 0 0 2px var(--cherry)}
+.toggle{cursor:pointer;margin-top:16px}
+.toggle input{appearance:none;border-radius:22px;background:#d5c8cc;width:36px;height:21px;position:relative;transition:.2s;cursor:pointer}
+.toggle input:checked{background:var(--cherry)}
+.toggle input:before{content:"";width:15px;height:15px;background:#fff;position:absolute;top:3px;left:3px;transition:.2s;border-radius:50%;box-shadow:0 1px 3px #482f3b26}
+.toggle input:checked:before{transform:translateX(15px)}
+footer{margin-top:auto;color:var(--muted);font-size:12px}
+footer p{margin:5px 0;line-height:1.7}
+#reset{background:#f6e8ec;color:#9c3e5a;width:100%;height:42px;border-radius:11px;margin-top:12px}
+#reset:hover{background:#efd1da}
+.dock{display:flex;position:absolute;left:50%;bottom:19px;transform:translateX(-50%);padding:6px;gap:1px}
+.glass{background:#fffcfaf0;backdrop-filter:blur(18px);box-shadow:0 4px 26px #51223822,inset 0 0 0 1px #ffffffe6;border-radius:28px}
+.dock button{padding:0 14px;font-size:13px;height:36px;min-width:44px;border-radius:22px}
+.dock #spin{min-width:37px;padding:0 9px}
+.sep{background:#ddc9d1;margin:7px 5px;width:1px}
+#collapse{position:absolute;top:18px;right:18px;width:42px;height:42px}
+.lens{position:absolute;right:18px;bottom:20px;display:flex;padding:4px;flex-direction:column}
+.lens button{width:35px;height:36px;border-radius:50%}
+.folded #stage{right:0}.folded aside{display:none}
+.folded #collapse svg{transform:scaleX(-1)}
+#loader{position:fixed;inset:0;background:#fff8f7;display:grid;place-content:center;text-align:center;z-index:4;color:#8a4559}
+#loader[hidden]{display:none}#loader strong{font:700 28px SimSun,serif;letter-spacing:.16em}
+#loader .track{background:#eddce0;width:220px;margin:20px auto 15px;height:4px;border-radius:5px;overflow:hidden}
+#meter{width:3%;height:100%;background:#af4469;transition:width .24s}
+#why{max-width:360px;font:12px monospace;margin-top:12px}
+@media(max-height:755px){aside{padding-top:20px;padding-bottom:15px}.brand{margin-bottom:20px}section{padding:16px 0 18px}.toggle{margin-top:10px}.grid button,select{height:35px}}
+@media(max-width:980px){:root{--p:258px}aside{padding-right:17px;padding-left:17px}.dock button{min-width:36px;padding:0 10px}.lens{bottom:86px}}
+@media(max-width:740px){#stage{right:0}.dock{bottom:14px;gap:0;max-width:98vw;max-width:calc(100vw - 10px)}.dock button{font-size:12px;padding:0 clamp(5px,2vw,12px);min-width:0}.lens{bottom:76px;right:12px}#collapse{right:12px;top:12px;z-index:3}aside{border-radius:22px 0 0 22px;width:min(82vw,303px);padding:19px;box-shadow:-8px 0 36px #4b1e3422}.brand{margin:0 0 20px}.brand svg{width:32px;height:32px}.brand h1{font-size:20px}.folded #collapse:after{content:"表情";margin-right:4px}.folded #collapse{width:78px}.lens button{height:33px}body:not(.folded) #collapse{position:fixed}}
+.motion-row{display:flex;align-items:center;justify-content:space-between;margin:0 0 11px}
+.motion-row h2,.motion-row .toggle{margin:0}
+.motion-row .toggle{gap:5px;font-size:12px;color:#8f5467}
+@media(max-height:765px){.brand{margin-bottom:13px}section{padding:12px 0}h2{margin-bottom:10px}footer p{margin:4px 0;line-height:1.55}#reset{margin-top:6px;height:37px}}
+@media(max-width:420px){.dock button{padding:0 clamp(4px,1.45vw,7px)}.sep{margin:7px 2px}.dock #spin{padding:0 5px;min-width:30px}}
+</style></head><body>
+<div id="stage" data-mode="live" data-light="0"><canvas aria-label="银发樱粉三维模型，拖动可旋转，滚轮可缩放"></canvas>
+<div id="loupe">
+<button class="glass" id="showLoupe" aria-controls="details" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="M15 15l5.7 5.7M10 7v6M7 10h6"/></svg>细看</button>
+<div class="glass" id="details" hidden><button data-cam="neck">仰视颈部</button><button data-cam="jaw">侧看下颌</button><button data-cam="temple">耳侧发根</button><button data-cam="opposite">对侧耳后</button><button data-cam="crown">发顶分缝</button><button data-cam="nape">后发层次</button><button data-cam="elbow">肩肘姿态</button><button data-cam="grasp">握牌特写</button><button data-cam="plaque">手牌正面</button><button data-cam="reverse">手牌背面</button></div>
+</div>
+<button id="collapse" class="glass" aria-expanded="true" aria-label="切换控制面板" title="收起控制面板"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M15 4v16m-8-11 3 3-3 3"/></svg></button>
+<nav class="dock glass" aria-label="取景">
+<button data-cam="full">全身</button><button data-cam="bust" aria-pressed="true">半身</button><button data-cam="face">脸部</button><button data-cam="hands">双手</button><button data-cam="bag">挎包</button><button data-cam="shoes">裙鞋</button><button data-cam="side">侧颜</button><button data-cam="back">背面</button>
+<i class="sep"></i><button id="spin" aria-label="自动旋转" title="自动旋转" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 10a10 5 0 1 0 2-2M2 5v5h5"/><path d="M12 3v4m0 10v4"/></svg></button></nav>
+<div class="lens glass"><button id="closer" title="放大" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button><button id="farther" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button></div>
+</div>
+<aside>
+<header class="brand"><svg viewBox="-26 -26 52 52" aria-hidden="true"><path id="petal" d="M0 0Q-15-12-6-23Q-3-25 0-20Q3-25 6-23Q15-12 0 0Z"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5" fill="#fff2ce"/></svg><div><h1>银发樱粉</h1><small>3D 角色预览</small></div></header>
+<section>
+<div class="motion-row"><h2><svg viewBox="0 0 24 24"><path d="M7 13.5V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7a7 7 0 0 1-12.6 4.2L2 13.5a1.7 1.7 0 0 1 2.6-2.2Z"/></svg>手部动作</h2><label class="toggle">微动<input type="checkbox" id="idle" checked></label></div>
+<div class="grid" id="poses">
+<button data-arm="0" aria-pressed="true">自然垂手</button><button data-arm="1" aria-pressed="false">轻搭腰侧</button>
+<button data-arm="2" aria-pressed="false">双手叉腰</button><button data-arm="3" aria-pressed="false"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 14v7m-7-7h14q2 0 2-2V5q0-2-2-2H4Q2 3 2 5v7q0 2 2 2Z"/><path d="m11 11-2.65-2.45C6.2 6.2 9.16 4.4 11 6.67c1.84-2.27 4.8-.47 2.65 1.88Z" fill="currentColor" stroke="none"/></svg>举牌拜年</button>
+</div>
+</section>
+<section>
+<h2><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 10v.3m8-.3v.3M8.5 14q3.5 4.5 7 0"/></svg>表情</h2>
+<div class="grid">
+<button data-expression="art" aria-pressed="true">原画笑颜</button><button data-expression="neutral" title="开启微动时会自然眨眼">自然</button>
+<button data-expression="grin">双眼笑闭</button><button data-expression="wink">左眼笑眨</button>
+<button data-expression="happy">开心</button><button data-expression="surprised">惊讶</button>
+</div>
+<select id="more" aria-label="更多表情和口型">
+<option value="" disabled selected>更多表情与口型</option>
+<optgroup label="情绪"><option value="relaxed">放松</option><option value="sad">难过</option><option value="angry">生气</option></optgroup>
+<optgroup label="眨眼 · 按角色左右"><option value="blink">双眼闭合</option><option value="blink_R">眨右眼</option><option value="blink_L">眨左眼</option><option value="blink_smile_R">右眼笑闭</option><option value="blink_smile_L">左眼笑闭</option><option value="happy_mouth">只看露齿笑</option></optgroup>
+<optgroup label="元音口型"><option value="aa">A</option><option value="ih">I</option><option value="ou">U</option><option value="ee">E</option><option value="oh">O</option></optgroup></select>
+<label class="level">强度<input type="range" id="amount" aria-label="表情强度" min="0" max="100" value="100"><output id="amountText">100%</output></label>
+</section>
+<section><h2><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9" r="1.5"/><path d="m3 17 5-4 4 3 5-6 4 4"/></svg>场景</h2>
+<div id="background"><button data-bg="garden" aria-pressed="true"><i class="swatch"></i>樱花步道</button><button data-bg="studio"><i class="swatch"></i>柔光棚</button><button data-bg="clay"><i class="swatch"></i>素模</button></div>
+<div class="lights" role="group" aria-label="光线"><button data-lamp="0" aria-pressed="true">日光</button><button data-lamp="1" aria-pressed="false">夕照</button><button data-lamp="2" aria-pressed="false">月光</button></div>
+<div class="effects"><label class="toggle">电影柔光<input type="checkbox" id="lighting" checked></label>
+<label class="toggle">轮廓描边<input type="checkbox" id="ink" checked></label></div>
+</section>
+<footer><p>拖动旋转 · 滚轮缩放 · 双击回正<br>右键拖动可平移模型</p><button id="reset"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1.8 8M4 4v6h6"/></svg>恢复原画视角</button></footer>
+</aside>
+<div id="loader"><strong>银发樱粉</strong><div class="track"><div id="meter"></div></div><span id="loadmsg">正在打开三维场景</span><span id="why"></span></div>
+<script type="importmap">__IMPORTS__</script>
+__DATA__
+<script type="module">__STAGE__</script>
+<!-- __LICENSES__ -->
+</body></html>

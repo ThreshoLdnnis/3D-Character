@@ -1,0 +1,27 @@
+{
+  "clip": "gesture.bin",
+  "frames": 820,
+  "wind_phases": [
+    0.0,
+    0.66,
+    0.94,
+    1.2,
+    1.72,
+    2.51,
+    3.6,
+    4.96,
+    6.3,
+    8.32
+  ],
+  "hands": 5128,
+  "sleeves": 5321,
+  "failures": 0,
+  "checks": [
+    "finger self-intersection",
+    "hand vs garments",
+    "hand vs swaying hair",
+    "sleeves vs swaying hair",
+    "sleeves vs skirt"
+  ],
+  "hits": []
+}

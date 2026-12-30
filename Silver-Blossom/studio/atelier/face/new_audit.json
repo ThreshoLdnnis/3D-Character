@@ -1,0 +1,513 @@
+{
+  "originalVertices": 15856,
+  "morphPoints": 11735,
+  "triangles": 22916,
+  "error_micron": 0.11827796697616577,
+  "side_isolated": true,
+  "motions": {
+    "aa": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0930063,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 15.678
+    },
+    "blink": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0138594,
+      "triangle": 17296,
+      "location": [
+        742.5999755859375,
+        386.5,
+        281.29998779296875
+      ],
+      "largest_delta_mm": 32.312
+    },
+    "happy_eye": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.1998371,
+      "triangle": 17211,
+      "location": [
+        741.7999877929688,
+        396.70001220703125,
+        281.3999938964844
+      ],
+      "largest_delta_mm": 6.857
+    },
+    "brow_happy": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 1.0,
+      "triangle": 0,
+      "location": [
+        773.9000244140625,
+        408.6000061035156,
+        406.20001220703125
+      ],
+      "largest_delta_mm": 3.999
+    },
+    "angry_eye": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0057252,
+      "triangle": 16544,
+      "location": [
+        650.5,
+        391.70001220703125,
+        244.1999969482422
+      ],
+      "largest_delta_mm": 10.539
+    },
+    "brow_angry": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.9139845,
+      "triangle": 20842,
+      "location": [
+        646.2000122070312,
+        307.1000061035156,
+        207.60000610351562
+      ],
+      "largest_delta_mm": 14.218
+    },
+    "sad_eye": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0272248,
+      "triangle": 17299,
+      "location": [
+        743.7000122070312,
+        388.5,
+        282.3999938964844
+      ],
+      "largest_delta_mm": 10.067
+    },
+    "brow_sad": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.9069163,
+      "triangle": 20846,
+      "location": [
+        647.2000122070312,
+        309.3999938964844,
+        208.0
+      ],
+      "largest_delta_mm": 11.0
+    },
+    "relaxed_eye": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.1208567,
+      "triangle": 16551,
+      "location": [
+        651.0999755859375,
+        391.3999938964844,
+        245.39999389648438
+      ],
+      "largest_delta_mm": 11.182
+    },
+    "brow_relaxed": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.9453614,
+      "triangle": 20846,
+      "location": [
+        647.2000122070312,
+        309.3999938964844,
+        208.0
+      ],
+      "largest_delta_mm": 6.581
+    },
+    "surprised_eye": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.574351,
+      "triangle": 17418,
+      "location": [
+        695.5,
+        349.79998779296875,
+        236.3000030517578
+      ],
+      "largest_delta_mm": 5.792
+    },
+    "brow_surprised": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 1.0,
+      "triangle": 0,
+      "location": [
+        773.9000244140625,
+        408.6000061035156,
+        406.20001220703125
+      ],
+      "largest_delta_mm": 11.113
+    },
+    "blink_L": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0138594,
+      "triangle": 17296,
+      "location": [
+        742.5999755859375,
+        386.5,
+        281.29998779296875
+      ],
+      "largest_delta_mm": 32.18
+    },
+    "blink_R": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0292089,
+      "triangle": 13437,
+      "location": [
+        543.4000244140625,
+        396.0,
+        245.0
+      ],
+      "largest_delta_mm": 32.312
+    },
+    "blink_smile": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0100604,
+      "triangle": 17212,
+      "location": [
+        741.5,
+        396.70001220703125,
+        281.70001220703125
+      ],
+      "largest_delta_mm": 22.275
+    },
+    "blink_smile_L": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0100604,
+      "triangle": 17212,
+      "location": [
+        741.5,
+        396.70001220703125,
+        281.70001220703125
+      ],
+      "largest_delta_mm": 22.274
+    },
+    "blink_smile_R": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0279194,
+      "triangle": 10379,
+      "location": [
+        446.5,
+        393.0,
+        283.8999938964844
+      ],
+      "largest_delta_mm": 22.275
+    },
+    "happy_mouth": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0331793,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.368
+    },
+    "angry_mouth": {
+      "area_min_mm2": 0.001270357,
+      "least_ratio": 0.0289997,
+      "triangle": 15197,
+      "location": [
+        605.2999877929688,
+        507.20001220703125,
+        221.89999389648438
+      ],
+      "largest_delta_mm": 19.809
+    },
+    "sad_mouth": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0331087,
+      "triangle": 11932,
+      "location": [
+        585.2000122070312,
+        512.7999877929688,
+        253.0
+      ],
+      "largest_delta_mm": 20.126
+    },
+    "relaxed_mouth": {
+      "area_min_mm2": 0.001259584,
+      "least_ratio": 0.0457297,
+      "triangle": 15340,
+      "location": [
+        611.7000122070312,
+        504.0,
+        226.3000030517578
+      ],
+      "largest_delta_mm": 18.058
+    },
+    "surprised_mouth": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0524389,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.789
+    },
+    "ih": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0612758,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.834
+    },
+    "ou": {
+      "area_min_mm2": 0.00111848,
+      "least_ratio": 0.0103747,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 19.625
+    },
+    "ee": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0800839,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 16.507
+    },
+    "oh": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0783214,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.442
+    },
+    "art": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0279194,
+      "triangle": 10379,
+      "location": [
+        446.5,
+        393.0,
+        283.8999938964844
+      ],
+      "largest_delta_mm": 22.275
+    },
+    "wink": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0100604,
+      "triangle": 17212,
+      "location": [
+        741.5,
+        396.70001220703125,
+        281.70001220703125
+      ],
+      "largest_delta_mm": 22.274
+    },
+    "grin": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0100604,
+      "triangle": 17212,
+      "location": [
+        741.5,
+        396.70001220703125,
+        281.70001220703125
+      ],
+      "largest_delta_mm": 22.275
+    },
+    "both_happy": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0331793,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.368
+    },
+    "both_sad": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0272248,
+      "triangle": 17299,
+      "location": [
+        743.7000122070312,
+        388.5,
+        282.3999938964844
+      ],
+      "largest_delta_mm": 20.126
+    },
+    "both_angry": {
+      "area_min_mm2": 0.001270357,
+      "least_ratio": 0.0057252,
+      "triangle": 16544,
+      "location": [
+        650.5,
+        391.70001220703125,
+        244.1999969482422
+      ],
+      "largest_delta_mm": 19.809
+    },
+    "both_relaxed": {
+      "area_min_mm2": 0.001259584,
+      "least_ratio": 0.0457297,
+      "triangle": 15340,
+      "location": [
+        611.7000122070312,
+        504.0,
+        226.3000030517578
+      ],
+      "largest_delta_mm": 18.058
+    },
+    "both_surprised": {
+      "area_min_mm2": 0.001509262,
+      "least_ratio": 0.0524389,
+      "triangle": 11096,
+      "location": [
+        572.5999755859375,
+        506.29998779296875,
+        223.8000030517578
+      ],
+      "largest_delta_mm": 17.789
+    }
+  },
+  "contacts": {
+    "Jewel • Neck under chain": 22,
+    "neck_range_mm": [
+      -2.094,
+      11.422,
+      15.169
+    ],
+    "Jewel • Velvet": 0,
+    "Jewel • Velvet edges": 0,
+    "Jewel • Sweetheart rim": 0,
+    "Jewel • Trace chain": 0,
+    "Body": 0,
+    "Hair": 461,
+    "Spring_04_front_minus": 125,
+    "Spring_05_front_plus": 98,
+    "Spring_06_hair_back": 797,
+    "Spring_09_side_plus": 0
+  },
+  "eyes": {
+    "neutral": {
+      "0": [
+        1199,
+        1220
+      ],
+      "-35": [
+        1135,
+        731
+      ],
+      "35": [
+        710,
+        1183
+      ],
+      "-67": [
+        675,
+        0
+      ],
+      "67": [
+        0,
+        721
+      ]
+    },
+    "blink": {
+      "0": [
+        0,
+        0
+      ],
+      "-35": [
+        0,
+        0
+      ],
+      "35": [
+        0,
+        0
+      ],
+      "-67": [
+        0,
+        0
+      ],
+      "67": [
+        0,
+        0
+      ]
+    },
+    "blink_smile": {
+      "0": [
+        0,
+        0
+      ],
+      "-35": [
+        0,
+        0
+      ],
+      "35": [
+        0,
+        0
+      ],
+      "-67": [
+        0,
+        0
+      ],
+      "67": [
+        0,
+        0
+      ]
+    },
+    "art": {
+      "0": [
+        0,
+        1220
+      ],
+      "-35": [
+        0,
+        731
+      ],
+      "35": [
+        0,
+        1183
+      ],
+      "-67": [
+        0,
+        0
+      ],
+      "67": [
+        0,
+        721
+      ]
+    },
+    "wink": {
+      "0": [
+        1199,
+        0
+      ],
+      "-35": [
+        1135,
+        0
+      ],
+      "35": [
+        710,
+        0
+      ],
+      "-67": [
+        675,
+        0
+      ],
+      "67": [
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "input": "tailored.bin",
+  "output": "coif.bin",
+  "untouched_objects": 36,
+  "reworked_hair": {
+    "Hair": {
+      "vertices": 20827,
+      "faces": 30728,
+      "smallest_triangle_mm2": 6.50601561623207e-05
+    },
+    "Spring_04_front_minus": {
+      "vertices": 5190,
+      "faces": 7198,
+      "smallest_triangle_mm2": 0.0003485590987837012
+    },
+    "Spring_05_front_plus": {
+      "vertices": 4565,
+      "faces": 6372,
+      "smallest_triangle_mm2": 0.043584528655305134
+    },
+    "Spring_06_hair_back": {
+      "vertices": 52672,
+      "faces": 74674,
+      "smallest_triangle_mm2": 5.1372098625187826e-05
+    }
+  },
+  "earrings": {
+    "Spring_01_earring_cross": [
+      0,
+      0
+    ],
+    "Spring_03_earring_star": [
+      0,
+      0
+    ]
+  },
+  "comparisons": {
+    "ear": {
+      "neutral_triangle_pair_count_before": 701,
+      "neutral_triangle_pair_count_after": 0,
+      "max_after_in_tested_poses": 0
+    },
+    "scalp": {
+      "neutral_triangle_pair_count_before": 181,
+      "neutral_triangle_pair_count_after": 0,
+      "max_after_in_tested_poses": 0
+    },
+    "other": {
+      "neutral_triangle_pair_count_before": 283,
+      "neutral_triangle_pair_count_after": 267,
+      "max_after_in_tested_poses": 405
+    },
+    "back": {
+      "angles": 104,
+      "samples": 7136,
+      "rays": 461653,
+      "visible_before": 36,
+      "visible_after": 0
+    },
+    "top": {
+      "angles": 169,
+      "samples": 6410,
+      "rays": 800114,
+      "visible_before": 2332,
+      "visible_after": 0
+    },
+    "mixed": {
+      "angles": 245,
+      "samples": 19609,
+      "rays": 2457984,
+      "visible_before": 4824,
+      "visible_after": 0
+    }
+  },
+  "zone_definitions_m": {
+    "ear": "head face centroid y > -0.079 and 1.436 < z <= 1.591",
+    "scalp": "head face centroid z > 1.591",
+    "back": "head face centroid y > .036 and z > 1.49",
+    "top": "head face centroid z > 1.61",
+    "other": "face, eyes, jaw and other unselected regions"
+  },
+  "pose_count": 30
+}

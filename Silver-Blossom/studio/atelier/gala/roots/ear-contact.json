@@ -1,0 +1,22 @@
+{
+  "Spring_01_earring_cross": {
+    "ear_stud": 70,
+    "stud_wire": 42,
+    "wire_end": 80,
+    "end_pendant": 83,
+    "wire_skin": 0,
+    "wire_hair_cloth": 0,
+    "stud_hair_cloth": 0,
+    "cap_hair_cloth": 0
+  },
+  "Spring_03_earring_star": {
+    "ear_stud": 64,
+    "stud_wire": 42,
+    "wire_end": 90,
+    "end_pendant": 64,
+    "wire_skin": 0,
+    "wire_hair_cloth": 0,
+    "stud_hair_cloth": 0,
+    "cap_hair_cloth": 0
+  }
+}
