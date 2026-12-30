@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>星见 Hoshimi ✦ 角色图集与 3D 互动</title>
+<meta name="theme-color" content="#f7f7f9">
+<meta name="description" content="银白短发、蓝金星瞳，还有会摇的猫尾巴。看看星见的八张照片，或进入 3D 预览，试试表情、动作和举牌拜年。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="星见 Hoshimi ✦ 3D 角色图集">
+<meta property="og:description" content="转动星见，换个表情，让她向你挥手。">
+<meta property="og:image" content="https://thresholdnnis.github.io/3D-Character/img/cover.jpg">
+<meta property="og:image:width" content="1209">
+<meta property="og:image:height" content="1209">
+<meta property="og:image:alt" content="星见的蓝金星瞳与猫耳">
+<meta property="og:url" content="https://thresholdnnis.github.io/3D-Character/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="star.svg">
+<link rel="preload" href="img/face.webp" as="image">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="star" viewBox="0 0 40 40"><path d="M20 0 Q22 18 40 20 Q22 22 20 40 Q18 22 0 20 Q18 18 20 0" fill="currentColor"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="m12 1.8 9 5.1v10.2l-9 5.1-9-5.1V6.9zM3 7l9 5.1L21 7M12 12.1v10"/></symbol>
+</svg>
+<header>
+ <div class="brand"><svg viewBox="0 0 44 44"><path d="M4 23a18 18 0 1 1 14 16.5" stroke="#ac8651" stroke-width=".9" fill="none"/><use href="#star" x="8" y="8" height="28" width="28"/><use href="#star" width="11" height="11" x="2" y="28" color="#c9964d"/></svg><span>HOSHIMI</span><i></i><span class="sub">角色图集</span></div>
+ <button id="share" type="button"><svg viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M7.5 10H5a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2.5"/></svg>分享</button>
+</header>
+<main>
+ <div class="intro">
+  <div class="title"><h1>星见<svg aria-hidden="true"><use href="#star"/></svg></h1>
+   <div class="name" lang="en">Hoshimi</div></div>
+  <div class="lead"><div class="rule"><svg><use href="#star"/></svg></div><p>银白的猫耳，藏着星光的眼睛。<br>和星见打个招呼吧。</p></div>
+  <div class="actions"><a href="live/" id="entry"><svg><use href="#cube"/></svg>进入 3D 预览<svg class="go" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a><a href="live/#festival" id="party">看举牌拜年<svg><use href="#arrow"/></svg></a></div>
+ </div>
+ <section class="viewer" aria-label="星见的八张渲染图">
+  <div class="photo" id="photo">
+    <img id="art" src="img/face.webp" draggable="false" alt="星见的猫耳和蓝金星瞳" fetchpriority="high">
+    <button id="open" aria-label="打开大图"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+  </div>
+  <div class="caption">
+   <div class="counter" aria-live="polite"><span id="n">01</span><em>/</em> 08 <i></i><strong id="label">星瞳特写</strong></div>
+   <div class="nav"><button id="prev" aria-label="上一张"><svg><use href="#arrow"/></svg></button><button id="next" aria-label="下一张"><svg><use href="#arrow"/></svg></button></div>
+  </div>
+  <div id="film" aria-label="选取图片"></div>
+ </section>
+</main>
+<footer><span>HOSHIMI　 /　 VOL. 08</span><span class="line"></span><svg aria-hidden="true"><use href="#star"/></svg></footer>
+<div id="notice" role="status" hidden></div>
+<dialog id="large" aria-label="大图"><button id="close" aria-label="关闭大图"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button><img id="zoom" alt=""><button id="left" aria-label="上一张"><svg><use href="#arrow"/></svg></button><button id="right" aria-label="下一张"><svg><use href="#arrow"/></svg></button></dialog>
+<script src="gallery.js"></script>
+</body>
+</html>
