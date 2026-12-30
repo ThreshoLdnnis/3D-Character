@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>银发樱粉 · 设定图校对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#372f3a;background:#fbf9f7;--paper:#eee9ed;--rule:#e4dcdd;--red:#983e5d}
+main{max-width:1570px;padding:30px 4vw 48px;margin:auto}header,.bar,nav,.line,.switch,.foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.bar,.line,.foot{justify-content:space-between}
+p,h1,h2{margin:0}h1{font:600 clamp(28px,3vw,42px)/1.4 "Songti SC",SimSun,serif;letter-spacing:.06em}h2{font-size:17px;letter-spacing:.025em}
+header{padding:0 0 20px;border-bottom:1px solid var(--rule)}.k{font:600 11px/1.5 system-ui;color:var(--red);letter-spacing:.18em;margin-bottom:5px;text-transform:uppercase}
+a{color:var(--red);text-underline-offset:4px}button,a,.tab{cursor:pointer}button,.tab{font:inherit;font-size:14px;line-height:1.5;border:1px solid var(--rule);padding:8px 14px;background:#fff;color:inherit;border-radius:9px;transition:background .15s}button:hover,.tab:hover{background:#fbe8f0}button[aria-pressed=true],.go{color:#fff;background:#443444;border-color:#443444}
+nav{gap:6px}.bar{padding:20px 0 16px}.bar nav button{padding:9px 19px}.switch{font-size:13px;gap:16px}
+label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}input{accent-color:var(--red)}input[type=checkbox]{width:16px;height:16px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:12px}
+figure{margin:0;min-width:0;border:1px solid var(--rule);background:white;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.art{aspect-ratio:1;display:block;width:100%;position:relative;overflow:hidden;background:var(--paper);border:0;border-radius:0;padding:0;cursor:zoom-in}
+.art:hover{background:var(--paper)}.art img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .2s}.art:hover img{transform:scale(1.025)}.guide{position:absolute;inset:0;pointer-events:none;display:none}.ruler .guide{display:block}.guide i{position:absolute;width:100%;border-top:1px dashed rgba(136,65,97,.72);left:0}.dark{--paper:#3d3546}.dark .guide i{border-color:#d5efff99}
+figcaption{padding:14px 16px;display:flex;flex-direction:column;flex:1}.tag{color:#9c4564;font:600 11px system-ui;letter-spacing:.11em;text-transform:uppercase}figcaption p{font-size:14px;color:#695d67;margin-top:6px;flex:1}figcaption .line:last-child{margin-top:15px;padding-top:10px;border-top:1px solid #f0e9eb;font-size:13px}
+aside{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;margin:22px 0;padding:22px 0;border-block:1px solid var(--rule)}
+aside p,.foot{font-size:14px;color:#645767}aside p{margin:7px 0}textarea{margin-top:8px;width:100%;min-height:105px;font-size:14px;line-height:1.6;padding:12px;border-radius:9px;resize:vertical;border:1px solid #d9cdd3;font-family:inherit}#count{color:var(--red);font-size:14px}
+dialog{border:none;border-radius:18px;background:#fcfaf9;color:inherit;padding:16px;width:min(96vw,1260px);max-width:96vw;max-height:96dvh}dialog::backdrop{background:#281e2baa}dialog .line{padding-bottom:12px}.compare{display:grid;grid-template-columns:minmax(0,35fr) minmax(0,65fr);gap:12px}.compare img{width:100%;height:70vh;object-fit:contain;display:block;background:var(--paper);border-radius:10px}.compare b{font-size:13px}.compare .zoom{overflow:auto}.zoom.in img{width:165%;height:auto;max-width:none;cursor:zoom-out}.zoom img{cursor:zoom-in}.zoom{height:70vh}.compare img.org{object-fit:contain}#help{margin-top:10px;font-size:13px;color:#6d5e69}.tip{color:var(--red)}.muted{font-size:12px;color:#786977}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}main{padding:20px 3vw}.bar{gap:14px}aside{grid-template-columns:1fr;gap:12px}}
+@media(max-width:560px){.grid{gap:8px}.tag{display:none}.bar nav button,button,.tab{font-size:13px;padding:7px 10px}.switch{gap:10px}figcaption{padding:10px}figcaption p{font-size:12px}h2{font-size:15px}figcaption .line:last-child{font-size:12px}#count{font-size:12px}.compare{grid-template-columns:1fr 1.5fr;gap:5px}.compare img,.zoom{height:46vh}dialog{padding:10px}.foot{font-size:12px}}
+</style>
+<main>
+<header><div><div class="k">Character study &nbsp; / &nbsp; 01</div><h1>银发樱粉 · 设定图校对</h1></div><div class="switch"><a href="01-source.png" target="_blank">查看原画</a><a href="网格练习.html">三维网格练习 ↗</a><a class="tab go" style="text-decoration:none" href="https://github.com/ThreshoLdnnis/3D-Character/releases/tag/silver-blossom-v1.0.0" target="_blank" rel="noopener">下载练习工程 ↗</a></div></header>
+<div class="bar"><nav id="tabs"></nav><div class="switch"><label><input type="checkbox" id="lines">水平参考线</label><label><input type="checkbox" id="dim">深色底</label><span id="count"></span></div></div>
+<div class="grid" id="grid"></div>
+<aside>
+<div><div class="k" id="lesson"></div><h2 id="heading"></h2><p id="brief"></p><p class="tip">点图可与原画并排看。左右均按角色自身判断。</p></div>
+<div><div class="line"><h2>我的修改意见</h2><button id="save">导出核对记录 ↓</button></div><textarea maxlength="4000" id="note" aria-label="我的修改意见" placeholder="写明哪张图、哪里需要改、哪些细节必须保留。"></textarea><div id="local" class="muted">勾选和笔记只保存在本浏览器，不会提交建模。</div></div>
+</aside>
+<div class="foot"><span>八视图已确认。<a href="网格练习.html">转到三维网格练习 ↗</a>　<a href="彩色模型练习.html">第四步彩色模型 ↗</a></span><span>下载工程后，用 Charakuru 2.0.0 导入 .charakit 套件。</span></div>
+</main>
+<dialog id="modal"><div class="line"><h2 id="mt"></h2><nav><button id="prev">← 上一张</button><button id="next">下一张 →</button><button id="close">关闭 ×</button></nav></div><div class="compare"><div><b>原画</b><img class="org" src="01-source.png" alt="用户提供的原画"></div><div><b>参考图 · 点击放大，再次点击还原</b><div class="zoom"><img id="big" alt="选中的参考图"></div></div></div><p id="help"></p></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const sets=[
+ ['头部四向','先用发饰分清左右','找到交叉夹，再找粉花。两侧饰品应分别跟着同一只耳朵转动。原画遮住了右眼，建模时暂按左眼补色。眨眼和露齿笑留给表情阶段。', [2,34,48,98],
+ [['head-front','正面','双眼平视，画面左为交叉夹，右为花与星。'],['head-left','左侧','鼻尖朝左。近侧有花星夹、粉结和粉星耳坠。'],['head-back','背面','发结在画面左。后发走向依据单张原画推定。'],['head-right','右侧','鼻尖朝右。近侧为交叉夹、横夹和十字坠。']]],
+ ['身体四向','沿着一根背带检查转面','背带从本人右肩跨到左胯，正面和背面看起来方向相反。侧面沿手臂轴线观察，袖口和手指会重叠。检查近侧的小袖结与袋子，手指分离程度需在网格阶段再看。',[3,13,27,57,68,97],
+ [['body-front','正面','双臂平举，手和鞋留白。包在画面右。'],['body-left','左侧','脚尖朝左，能看到斜挎包、徽章和垂耳挂件。'],['body-back','背面','背带由画面右肩走向左胯，后领下为开衫。'],['body-right','右侧','脚尖朝右，包被裙子挡住，背带搭在近肩。']]],
+ ['全身三视图','核对约五头身的比例','打开水平参考线，比较头顶、下巴、腰、裙摆和鞋底。分件图各自铺满画布，不能把两张图的像素高度当成实际头身比。三张全身图用于组装时目测对齐。',[0.8,19,27,38,64,99],
+ [['view-front','全身正面','前发落在领口两旁，检查头部大小和腰线。'],['view-side','全身右侧','鼻尖与鞋尖朝右，观察下巴与颈部衔接。'],['view-back','全身背面','检查后发长度、左胯包和裙摆露出的范围。']]]];
+const key='charakuru-study-c_4mbptrtd-01';let state={checked:{},note:''},tab=0,idx=0;
+try{const data=JSON.parse(localStorage.getItem(key));if(data&&data.checked)state=data}catch{}
+function keep(){try{localStorage.setItem(key,JSON.stringify(state))}catch{$('local').textContent='浏览器不允许本地保存，关闭前请导出核对记录。'}}
+function path(s){return (s.startsWith('view-')?'03-balance/':'02-views/')+s+'.png'}
+function update(){$('count').textContent='已核对 '+Object.values(state.checked).filter(Boolean).length+' / 11'}
+function render(t){
+ tab=t;let [label,title,blurb,lines,items]=sets[t];$('lesson').textContent='Exercise 0'+(t+1);$('heading').textContent=title;$('brief').textContent=blurb;
+ $('tabs').innerHTML=sets.map((g,i)=>'<button aria-pressed="'+(i===tab)+'">'+g[0]+'</button>').join('');
+ [...$('tabs').children].forEach((b,i)=>b.onclick=()=>render(i));$('grid').style.setProperty('--n',items.length);
+ $('grid').innerHTML=items.map(([id,name,tip],i)=>'<figure><button class="art" aria-label="对照'+name+'"><img alt="'+name+'" src="'+path(id)+'"><span class="guide">'+lines.map(l=>'<i style="top:'+l+'%"></i>').join('')+'</span></button><figcaption><div class="line"><h2>'+name+'</h2><span class="tag">'+id.replace('-',' / ')+'</span></div><p>'+tip+'</p><div class="line"><label><input type="checkbox" '+(state.checked[id]?'checked':'')+'>已核对</label><a href="'+path(id)+'" target="_blank">原尺寸 ↗</a></div></figcaption></figure>').join('');
+ [...$('grid').children].forEach((el,i)=>{el.querySelector('.art').onclick=()=>show(i);el.querySelector('input').onchange=e=>{state.checked[items[i][0]]=e.target.checked;keep();update()}});update()
+}
+function show(i){let items=sets[tab][4];idx=(i+items.length)%items.length;let [id,name,tip]=items[idx];$('mt').textContent=sets[tab][0]+' · '+name;$('big').src=path(id);$('big').parentNode.classList.remove('in');$('help').textContent=tip;if(!$('modal').open)$('modal').showModal()}
+$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1);$('close').onclick=()=>$('modal').close();$('big').onclick=()=>{let z=$('big').parentNode;z.classList.toggle('in');z.scrollLeft=(z.scrollWidth-z.clientWidth)/2;z.scrollTop=0};
+document.onkeydown=e=>{if($('modal').open&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(idx+(e.key==='ArrowLeft'?-1:1))}}
+$('lines').onchange=e=>document.body.classList.toggle('ruler',e.target.checked);$('dim').onchange=e=>document.body.classList.toggle('dark',e.target.checked);$('note').value=state.note;$('note').oninput=e=>{state.note=e.target.value;keep()};
+$('save').onclick=()=>{let s='# 银发樱粉 · 核对记录\n\n'+sets.map(g=>'## '+g[0]+'\n\n'+g[4].map(([id,n,d])=>'- ['+(state.checked[id]?'x':' ')+'] '+n+'  '+id+'　'+d).join('\n')).join('\n\n')+'\n\n## 修改意见\n\n'+state.note+'\n';let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/markdown;charset=utf-8'}));a.download='银发樱粉-核对记录.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+render(0);
+</script></html>
