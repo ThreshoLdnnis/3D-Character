@@ -1,0 +1,9 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+*.png binary
+*.mp4 binary
+*.bin binary
+*.fbx binary
+*.html -text
+studio/vendor/** -text
