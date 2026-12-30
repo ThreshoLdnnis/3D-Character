@@ -1,3 +1,13 @@
+# 3D Character · 角色作品集
+
+| 角色 | 内容 | 快速入口 |
+| --- | --- | --- |
+| [银发樱粉](Silver-Blossom/README.md) | 可转动的全身角色、眨眼露齿笑、双手叉腰和举牌拜年 | [下载离线互动预览](https://github.com/ThreshoLdnnis/3D-Character/releases/download/silver-blossom-v1.0.0/Silver-Blossom-3D.html) · [制作教程](Silver-Blossom/outputs/从原画到虚拟形象.md) · [工程下载](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/silver-blossom-v1.0.0) |
+| [星见](Hoshimi) | 羊年大吉 2027 | [动作与预览图](Hoshimi/Hoshimi-Sheep2027) · [预览器说明](Hoshimi/viewer/README.md) |
+| [霁雪](gallery) | 白发角色静态半身像、4K 贴图和精修对照 | [渲染图库](gallery) · [作品包与工程](https://github.com/ThreshoLdnnis/3D-Character/releases/tag/v1.0.0) |
+
+---
+
 <div align="center">
 
 # 霁雪 · Jixue
